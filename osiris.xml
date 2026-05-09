@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="osiris" fetch="https://github.com/SADASDASDdasfasd" revision="main" />
-
-  <project path="vendor/osiris" name="vendor_osiris" remote="osiris" revision="main" />
-  <project path="packages/apps/OsirisLauncher" name="packages_apps_OsirisLauncher" remote="osiris" revision="main" />
-  <project path="packages/apps/OsirisSettings" name="packages_apps_OsirisSettings" remote="osiris" revision="main" />
-  <project path="frameworks/base" name="frameworks_base" remote="osiris" revision="osiris-16" />
+  <remote name="osiris" fetch="https://github.com/SADASDASDdasfasd" />
+  <project path="vendor/osiris" name="vendor_osiris" remote="osiris" />
+  <project path="packages/apps/OsirisLauncher" name="packages_apps_OsirisLauncher" remote="osiris" />
 </manifest>

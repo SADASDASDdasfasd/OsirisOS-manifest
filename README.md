@@ -1,6 +1,12 @@
-# Osiris OS Manifest
+# Osiris OS
 
-Complete Osiris OS local manifest for AOSP-based build.
+Heavily customized AOSP-based ROM with Egyptian mythology theme.
 
-## Usage
-Place in .repo/local_manifests/osiris.xml
+**Tagline**: Rise from the Duat.
+
+## Build Instructions
+1. repo init -u https://android.googlesource.com/platform/manifest -b android16-qpr2-release
+2. Copy osiris.xml to .repo/local_manifests/
+3. repo sync
+4. . build/envsetup.sh && lunch osiris_device-userdebug
+5. m otapackage
