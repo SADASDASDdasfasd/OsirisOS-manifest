@@ -1,9 +1,6 @@
 # Osiris OS Manifest
 
-## Resurrection of Android
+Complete Osiris OS local manifest for AOSP-based build.
 
-repo init -u https://android.googlesource.com/platform/manifest -b android16-qpr* 
-
-Copy local_manifests/osiris.xml here.
-
-**Rise from the Duat.**
+## Usage
+Place in .repo/local_manifests/osiris.xml
